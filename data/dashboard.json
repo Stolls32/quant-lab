@@ -1694,12 +1694,12 @@
     "win_rate": 0.0
    },
    {
-    "avg_loss": -12.45,
+    "avg_loss": -12.58,
     "avg_win": 14.36,
-    "cash": 68.3856,
+    "cash": 89.2579,
     "ci": [
-     -3.81,
-     3.91
+     -4.04,
+     3.67
     ],
     "description": "Buys hard pullbacks in tokens that are up on the day, once they bounce.",
     "enabled": true,
@@ -1708,7 +1708,7 @@
      [
       "100+ trades",
       false,
-      "58/100"
+      "59/100"
      ],
      [
       "30+ days",
@@ -1717,23 +1717,23 @@
      ],
      [
       "Profitable",
-      true,
-      "$+0.43"
+      false,
+      "$-3.70"
      ],
      [
       "Survives 2x costs",
       false,
-      "$-74.34"
+      "$-79.65"
      ],
      [
       "Edge CI > 0",
       false,
-      "-3.8%"
+      "-4.0%"
      ],
      [
       "Beats coin flip",
       false,
-      "p=0.033"
+      "p=0.038"
      ],
      [
       "Beats SOL",
@@ -1747,20 +1747,10 @@
      ]
     ],
     "max_dd": 31.82,
-    "mean_ret": 0.03,
+    "mean_ret": -0.25,
     "name": "dip_reclaim",
-    "positions": [
-     {
-      "entry": 0.0006883,
-      "price": 0.0006372,
-      "ret_pct": -7.42,
-      "since": "2026-11-30T13:59:15Z",
-      "symbol": "STEADY",
-      "url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
-      "usd_in": 25.0
-     }
-    ],
-    "profit_factor": 1.0,
+    "positions": [],
+    "profit_factor": 0.96,
     "return_pct": -9.64,
     "role": "bot",
     "series": [
@@ -3370,9 +3360,9 @@
      ]
     ],
     "start": 100.0,
-    "trades": 58,
+    "trades": 59,
     "verdict": "COLLECTING DATA",
-    "win_rate": 46.6
+    "win_rate": 45.8
    },
    {
     "avg_loss": 0.0,
@@ -3392,8 +3382,8 @@
     "positions": [
      {
       "entry": 101.96,
-      "price": 70.51,
-      "ret_pct": -30.85,
+      "price": 70.73,
+      "ret_pct": -30.63,
       "since": "2026-10-28T18:39:23Z",
       "symbol": "SOL",
       "url": "https://dexscreener.com/solana/czfq3xzzdmsdgduyrnltrhgc47cxcztlg4crryfu44ze",
@@ -11658,8 +11648,19 @@
     "win_rate": 33.3
    }
   ],
-  "days": 32.84,
+  "days": 32.85,
   "events": [
+   {
+    "ai_scored": 0,
+    "closed": [
+     "dip_reclaim:STEADY:stop_loss:-16.511%"
+    ],
+    "discovered": 57,
+    "opened": [],
+    "safe": 14,
+    "snapshots": 98,
+    "ts": "2026-11-30T14:59:15Z"
+   },
    {
     "ai_scored": 0,
     "closed": [],
@@ -12014,20 +12015,21 @@
     "safe": 12,
     "snapshots": 109,
     "ts": "2026-11-30T07:26:39Z"
-   },
-   {
-    "ai_scored": 0,
-    "closed": [],
-    "discovered": 63,
-    "opened": [],
-    "safe": 12,
-    "snapshots": 110,
-    "ts": "2026-11-30T07:21:39Z"
    }
   ],
-  "last_tick": "2026-11-30T14:54:15Z",
+  "last_tick": "2026-11-30T14:59:15Z",
   "p_bar": 0.01,
   "recent_trades": [
+   {
+    "bot": "dip_reclaim",
+    "closed_at": "2026-11-30T14:59:15Z",
+    "exit_reason": "stop_loss",
+    "hold_min": "60.0",
+    "pnl_usd": "-4.127729",
+    "ret_pct": "-16.511",
+    "symbol": "STEADY",
+    "url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka"
+   },
    {
     "bot": "dip_reclaim",
     "closed_at": "2026-11-30T12:09:15Z",
@@ -12617,220 +12619,210 @@
     "ret_pct": "-23.693",
     "symbol": "coin",
     "url": "https://dexscreener.com/solana/gacmbdqtw7hbuev6bwe583yxw5gs9gjgr59gymvygtri"
-   },
-   {
-    "bot": "random_control",
-    "closed_at": "2026-11-05T22:41:13Z",
-    "exit_reason": "time_exit",
-    "hold_min": "360.4",
-    "pnl_usd": "-0.351854",
-    "ret_pct": "-6.982",
-    "symbol": "jeff",
-    "url": "https://dexscreener.com/solana/jcxwfczgjgjc8nza5qb6jp3cgvqw4vgug4tqj87g5zny"
    }
   ],
   "scan": [
    {
     "address": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
-    "age_h": 0.8,
-    "buys_m5": 1052,
-    "h1": 903.0,
-    "h24": 903.0,
-    "liq": 43476,
-    "m5": 5.04,
-    "price": 0.0002886,
-    "sells_m5": 839,
+    "age_h": 0.9,
+    "buys_m5": 705,
+    "h1": 806.0,
+    "h24": 806.0,
+    "liq": 40021,
+    "m5": -2.56,
+    "price": 0.0002605,
+    "sells_m5": 410,
     "symbol": "INFINITE",
     "url": "https://dexscreener.com/solana/d4vs4btfsrrpaew5ulskxbsgstxyqkgrjiokfnmwshkt",
-    "vol_m5": 106458
+    "vol_m5": 51409
    },
    {
     "address": "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump",
-    "age_h": 0.7,
-    "buys_m5": 798,
-    "h1": 831.0,
-    "h24": 831.0,
-    "liq": 49845,
-    "m5": 33.1,
-    "price": 0.0004817,
-    "sells_m5": 158,
+    "age_h": 0.8,
+    "buys_m5": 723,
+    "h1": 1021.0,
+    "h24": 1021.0,
+    "liq": 54182,
+    "m5": 16.27,
+    "price": 0.0005801,
+    "sells_m5": 166,
     "symbol": "INFINITE",
     "url": "https://dexscreener.com/solana/eunrncfk5q4cfzdfajpnup6jznw6cae165ry97zsa7cr",
-    "vol_m5": 23684
+    "vol_m5": 23754
+   },
+   {
+    "address": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+    "age_h": 5.6,
+    "buys_m5": 58,
+    "h1": -30.29,
+    "h24": 190.0,
+    "liq": 21038,
+    "m5": 1.87,
+    "price": 8.795e-05,
+    "sells_m5": 31,
+    "symbol": "RIKU",
+    "url": "https://dexscreener.com/solana/tmoxwilyd19iefezqdqct9k6hjdgkxafpvgdb6tv9b2",
+    "vol_m5": 3569
    },
    {
     "address": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
     "age_h": 794.4,
-    "buys_m5": 36,
-    "h1": -8.91,
-    "h24": 5.89,
-    "liq": 65391,
-    "m5": -2.78,
-    "price": 0.0002738,
-    "sells_m5": 48,
+    "buys_m5": 34,
+    "h1": -7.91,
+    "h24": 10.48,
+    "liq": 66084,
+    "m5": 3.37,
+    "price": 0.0002804,
+    "sells_m5": 39,
     "symbol": "DIGS",
     "url": "https://dexscreener.com/solana/3mxdjdz1gae5hzic4dj4unldxj5dbcc9jssyq55mfykg",
-    "vol_m5": 2355
-   },
-   {
-    "address": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
-    "age_h": 5.5,
-    "buys_m5": 56,
-    "h1": -31.38,
-    "h24": 186.0,
-    "liq": 20961,
-    "m5": -0.24,
-    "price": 8.684e-05,
-    "sells_m5": 28,
-    "symbol": "RIKU",
-    "url": "https://dexscreener.com/solana/tmoxwilyd19iefezqdqct9k6hjdgkxafpvgdb6tv9b2",
-    "vol_m5": 2257
-   },
-   {
-    "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-    "age_h": 562.4,
-    "buys_m5": 9,
-    "h1": 2.86,
-    "h24": 28.85,
-    "liq": 320307,
-    "m5": -0.68,
-    "price": 0.01553,
-    "sells_m5": 11,
-    "symbol": "BRUH",
-    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-    "vol_m5": 1427
+    "vol_m5": 2121
    },
    {
     "address": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
     "age_h": 9.8,
-    "buys_m5": 26,
-    "h1": -14.48,
-    "h24": 366.0,
-    "liq": 28943,
-    "m5": -7.77,
-    "price": 0.0001531,
-    "sells_m5": 21,
+    "buys_m5": 48,
+    "h1": -30.17,
+    "h24": 373.0,
+    "liq": 29153,
+    "m5": 3.26,
+    "price": 0.0001555,
+    "sells_m5": 19,
     "symbol": "DUCK",
     "url": "https://dexscreener.com/solana/gdbzqt72uqyk4kdgzvm4oifs9anqzah7zxnqoyxtjz23",
-    "vol_m5": 1398
-   },
-   {
-    "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "age_h": 1316.4,
-    "buys_m5": 4,
-    "h1": -5.55,
-    "h24": -14.22,
-    "liq": 278033,
-    "m5": -0.06,
-    "price": 0.006021,
-    "sells_m5": 3,
-    "symbol": "CBUCKS",
-    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-    "vol_m5": 1366
-   },
-   {
-    "address": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
-    "age_h": 141.7,
-    "buys_m5": 2,
-    "h1": -5.51,
-    "h24": -5.46,
-    "liq": 23379,
-    "m5": -2.6,
-    "price": 0.0001565,
-    "sells_m5": 7,
-    "symbol": "Santa",
-    "url": "https://dexscreener.com/solana/4p4wjrdeihtbca4m1fnrvf1f9julspqzo1smcr1mnr7v",
-    "vol_m5": 1177
+    "vol_m5": 1710
    },
    {
     "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-    "age_h": 62.8,
-    "buys_m5": 6,
-    "h1": -7.93,
-    "h24": 50.38,
-    "liq": 113686,
-    "m5": -3.48,
-    "price": 0.0006372,
-    "sells_m5": 4,
+    "age_h": 62.9,
+    "buys_m5": 24,
+    "h1": -1.54,
+    "h24": 44.97,
+    "liq": 110684,
+    "m5": -4.04,
+    "price": 0.0006052,
+    "sells_m5": 7,
     "symbol": "STEADY",
     "url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
-    "vol_m5": 956
+    "vol_m5": 1613
+   },
+   {
+    "address": "9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump",
+    "age_h": 46.2,
+    "buys_m5": 15,
+    "h1": -1.12,
+    "h24": 431.0,
+    "liq": 25632,
+    "m5": -4.77,
+    "price": 0.0001357,
+    "sells_m5": 7,
+    "symbol": "birds",
+    "url": "https://dexscreener.com/solana/8vymnxspxy6smzz31gctuoql1qtkkxrp1z4hzawiw3vk",
+    "vol_m5": 660
+   },
+   {
+    "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+    "age_h": 562.5,
+    "buys_m5": 10,
+    "h1": 1.01,
+    "h24": 29.38,
+    "liq": 319074,
+    "m5": -0.22,
+    "price": 0.01544,
+    "sells_m5": 7,
+    "symbol": "BRUH",
+    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+    "vol_m5": 644
    },
    {
     "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
     "age_h": 43.1,
-    "buys_m5": 28,
-    "h1": 6.92,
-    "h24": 76.27,
-    "liq": 32963,
-    "m5": 0.14,
-    "price": 0.0002129,
-    "sells_m5": 13,
+    "buys_m5": 10,
+    "h1": 1.48,
+    "h24": 56.6,
+    "liq": 32821,
+    "m5": -0.49,
+    "price": 0.0002116,
+    "sells_m5": 19,
     "symbol": "XRP1000",
     "url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
-    "vol_m5": 367
+    "vol_m5": 463
    },
    {
     "address": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
-    "age_h": 39.7,
+    "age_h": 39.8,
     "buys_m5": 0,
-    "h1": 0.58,
-    "h24": 203.0,
-    "liq": 21058,
-    "m5": -2.76,
-    "price": 9.769e-05,
-    "sells_m5": 1,
+    "h1": -6.82,
+    "h24": 207.0,
+    "liq": 20337,
+    "m5": -5.92,
+    "price": 9.19e-05,
+    "sells_m5": 3,
     "symbol": "Cooke",
     "url": "https://dexscreener.com/solana/jxmof7kejucggxut83ax8vzvlkbejzmaoazj6gfzzgh",
-    "vol_m5": 350
-   },
-   {
-    "address": "PwHLtUjn3bkTyq53AcVjrsxnoQHUjXgoivXptNrpump",
-    "age_h": 42.1,
-    "buys_m5": 2,
-    "h1": -9.68,
-    "h24": 98.85,
-    "liq": 26018,
-    "m5": 0.91,
-    "price": 0.0001426,
-    "sells_m5": 1,
-    "symbol": "CS16",
-    "url": "https://dexscreener.com/solana/bzvy2cwypundcn6mtgni6py7kkraqqnn2qpqnzjn7nuh",
-    "vol_m5": 246
-   },
-   {
-    "address": "9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump",
-    "age_h": 46.1,
-    "buys_m5": 4,
-    "h1": 0.37,
-    "h24": 460.0,
-    "liq": 26340,
-    "m5": 2.62,
-    "price": 0.0001425,
-    "sells_m5": 3,
-    "symbol": "birds",
-    "url": "https://dexscreener.com/solana/8vymnxspxy6smzz31gctuoql1qtkkxrp1z4hzawiw3vk",
-    "vol_m5": 193
+    "vol_m5": 157
    },
    {
     "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-    "age_h": 377.9,
-    "buys_m5": 0,
-    "h1": 9.78,
-    "h24": -12.18,
-    "liq": 31540,
-    "m5": 0.0,
-    "price": 0.0001855,
+    "age_h": 378.0,
+    "buys_m5": 2,
+    "h1": 14.08,
+    "h24": -8.76,
+    "liq": 31591,
+    "m5": 0.82,
+    "price": 0.000187,
     "sells_m5": 0,
     "symbol": "PumpMas",
     "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
+    "vol_m5": 109
+   },
+   {
+    "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+    "age_h": 1316.5,
+    "buys_m5": 1,
+    "h1": -4.12,
+    "h24": -14.24,
+    "liq": 277980,
+    "m5": -0.02,
+    "price": 0.00602,
+    "sells_m5": 1,
+    "symbol": "CBUCKS",
+    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+    "vol_m5": 17
+   },
+   {
+    "address": "CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
+    "age_h": 141.8,
+    "buys_m5": 0,
+    "h1": -6.77,
+    "h24": -7.5,
+    "liq": 23379,
+    "m5": 0.0,
+    "price": 0.0001565,
+    "sells_m5": 0,
+    "symbol": "Santa",
+    "url": "https://dexscreener.com/solana/4p4wjrdeihtbca4m1fnrvf1f9julspqzo1smcr1mnr7v",
+    "vol_m5": 0
+   },
+   {
+    "address": "PwHLtUjn3bkTyq53AcVjrsxnoQHUjXgoivXptNrpump",
+    "age_h": 42.2,
+    "buys_m5": 0,
+    "h1": -9.17,
+    "h24": 98.85,
+    "liq": 26018,
+    "m5": 0.0,
+    "price": 0.0001426,
+    "sells_m5": 0,
+    "symbol": "CS16",
+    "url": "https://dexscreener.com/solana/bzvy2cwypundcn6mtgni6py7kkraqqnn2qpqnzjn7nuh",
     "vol_m5": 0
    }
   ],
   "started_at": "2026-10-28T18:39:23Z",
-  "ticks": 7613,
+  "ticks": 7614,
   "watching": 120
  },
- "generated_at": "2026-11-30T14:54:24Z",
+ "generated_at": "2026-11-30T14:59:24Z",
  "stocks": null
 }
