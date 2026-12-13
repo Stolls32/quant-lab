@@ -3382,7 +3382,7 @@
     "positions": [
      {
       "entry": 101.96,
-      "price": 58.081,
+      "price": 58.077,
       "ret_pct": -43.04,
       "since": "2026-10-28T18:39:23Z",
       "symbol": "SOL",
@@ -11655,6 +11655,15 @@
     "closed": [],
     "discovered": 58,
     "opened": [],
+    "safe": 7,
+    "snapshots": 93,
+    "ts": "2026-12-13T06:40:39Z"
+   },
+   {
+    "ai_scored": 0,
+    "closed": [],
+    "discovered": 58,
+    "opened": [],
     "safe": 6,
     "snapshots": 93,
     "ts": "2026-12-13T06:35:39Z"
@@ -12000,18 +12009,9 @@
     "safe": 12,
     "snapshots": 79,
     "ts": "2026-12-13T03:25:39Z"
-   },
-   {
-    "ai_scored": 0,
-    "closed": [],
-    "discovered": 65,
-    "opened": [],
-    "safe": 12,
-    "snapshots": 79,
-    "ts": "2026-12-13T03:20:39Z"
    }
   ],
-  "last_tick": "2026-12-13T06:35:39Z",
+  "last_tick": "2026-12-13T06:40:39Z",
   "p_bar": 0.01,
   "recent_trades": [
    {
@@ -12618,67 +12618,81 @@
   "scan": [
    {
     "address": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
-    "age_h": 14.5,
-    "buys_m5": 105,
-    "h1": 10.98,
-    "h24": 385.0,
-    "liq": 26130,
-    "m5": -2.26,
-    "price": 0.0001188,
-    "sells_m5": 154,
+    "age_h": 14.6,
+    "buys_m5": 160,
+    "h1": 19.19,
+    "h24": 401.0,
+    "liq": 26610,
+    "m5": 1.2,
+    "price": 0.0001228,
+    "sells_m5": 169,
     "symbol": "FAUCAT",
     "url": "https://dexscreener.com/solana/6uqhpbq53krt2v4btftfg39su8nw26yceqrv9l7sb1ck",
-    "vol_m5": 1743
+    "vol_m5": 4061
+   },
+   {
+    "address": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
+    "age_h": 33.4,
+    "buys_m5": 6,
+    "h1": -4.81,
+    "h24": 5.52,
+    "liq": 40288,
+    "m5": -5.01,
+    "price": 0.0002501,
+    "sells_m5": 4,
+    "symbol": "TA",
+    "url": "https://dexscreener.com/solana/45yztfonhrkgvg2udmcggalhycarvxutu3c3y4bwbkwx",
+    "vol_m5": 503
+   },
+   {
+    "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+    "age_h": 424.6,
+    "buys_m5": 7,
+    "h1": 20.94,
+    "h24": 25.63,
+    "liq": 32683,
+    "m5": 1.24,
+    "price": 0.0002055,
+    "sells_m5": 7,
+    "symbol": "hacked",
+    "url": "https://dexscreener.com/solana/bznokmzvg8n6ra3ja22zbhytau6sjavc6tbvqkhq4gs8",
+    "vol_m5": 213
    },
    {
     "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
     "age_h": 135.2,
-    "buys_m5": 2,
-    "h1": -3.63,
-    "h24": 24.99,
-    "liq": 41528,
-    "m5": 2.14,
-    "price": 0.0002521,
+    "buys_m5": 0,
+    "h1": 3.7,
+    "h24": 21.68,
+    "liq": 40943,
+    "m5": -2.83,
+    "price": 0.0002449,
     "sells_m5": 5,
     "symbol": "Poppy",
     "url": "https://dexscreener.com/solana/gr2fb1rpzx6xqwfex1tf3hnauckdhxvg21vqf2ynz5jl",
-    "vol_m5": 166
+    "vol_m5": 114
    },
    {
     "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
-    "age_h": 289.6,
-    "buys_m5": 1,
-    "h1": 2.56,
-    "h24": -28.5,
-    "liq": 34173,
-    "m5": 0.98,
-    "price": 0.0002095,
+    "age_h": 289.7,
+    "buys_m5": 0,
+    "h1": 2.9,
+    "h24": -29.81,
+    "liq": 33869,
+    "m5": -1.83,
+    "price": 0.0002056,
     "sells_m5": 1,
     "symbol": "FOLD",
     "url": "https://dexscreener.com/solana/7x13snkstbmhtwdgcsbhjhvnwwrkff3j1reqvrzvzh2y",
-    "vol_m5": 62
-   },
-   {
-    "address": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
-    "age_h": 33.3,
-    "buys_m5": 1,
-    "h1": 1.42,
-    "h24": 4.05,
-    "liq": 40912,
-    "m5": -1.57,
-    "price": 0.0002579,
-    "sells_m5": 4,
-    "symbol": "TA",
-    "url": "https://dexscreener.com/solana/45yztfonhrkgvg2udmcggalhycarvxutu3c3y4bwbkwx",
-    "vol_m5": 47
+    "vol_m5": 22
    },
    {
     "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "age_h": 1620.1,
+    "age_h": 1620.2,
     "buys_m5": 0,
     "h1": 2.12,
-    "h24": 9.54,
-    "liq": 182436,
+    "h24": 11.56,
+    "liq": 182431,
     "m5": 0.0,
     "price": 0.002524,
     "sells_m5": 0,
@@ -12690,8 +12704,8 @@
     "address": "AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o",
     "age_h": 12226.7,
     "buys_m5": 0,
-    "h1": -2.72,
-    "h24": -11.34,
+    "h1": -2.66,
+    "h24": -10.65,
     "liq": 139404,
     "m5": 0.0,
     "price": 0.0009476,
@@ -12702,9 +12716,9 @@
    }
   ],
   "started_at": "2026-10-28T18:39:23Z",
-  "ticks": 9270,
-  "watching": 107
+  "ticks": 9271,
+  "watching": 108
  },
- "generated_at": "2026-12-13T06:35:47Z",
+ "generated_at": "2026-12-13T06:40:47Z",
  "stocks": null
 }
