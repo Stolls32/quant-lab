@@ -1,10 +1,10 @@
 # Quant Lab report
 
-_Updated 2026-12-15 04:48 UTC · paper money only._
+_Updated 2026-12-15 16:56 UTC · paper money only._
 
 ## Meme coins (Solana) — live paper trading
 
-Running **47.4 days** · 9,479 market checks · last check 2026-12-15T04:48:41Z · each bot started with $100.00
+Running **47.9 days** · 9,480 market checks · last check 2026-12-15T16:56:18Z · each bot started with $100.00
 
 > **Season 2.** All bots were reset with fresh paper money; gates and stats count this season only. Earlier seasons:
 > - Season 1: 2026-10-11 to 2026-10-28, $10 per bot; ended with `fresh_launch`, `momentum`, `random_control`, `volume_spike` out of money. Archived in `data/crypto/archive/season-1/`.
@@ -12,8 +12,8 @@ Running **47.4 days** · 9,479 market checks · last check 2026-12-15T04:48:41Z 
 | Bot | Equity | Return | Trades | Win % | Avg win / loss | Per-trade avg (95% CI) | Profit factor | Max DD | Open |
 |---|---:|---:|---:|---:|---|---|---:|---:|---:|
 | `claude_analyst` _(off: no API key)_ | $100.00 | +0.0% | 0 | – | – | – | – | 0.0% | 0 |
-| `dip_reclaim` | $95.11 | -4.9% | 64 | 45 | 16.1% / -12.9% | 0.2% (-4.2 to 4.8) | 1.03 | 31.8% | 1 |
-| `hold_sol` | $53.81 | -46.2% | 0 | – | – | – | – | 48.3% | 1 |
+| `dip_reclaim` | $92.48 | -7.5% | 65 | 45 | 16.1% / -13.0% | -0.0% (-4.1 to 4.3) | 1.00 | 31.8% | 0 |
+| `hold_sol` | $54.00 | -46.0% | 0 | – | – | – | – | 48.3% | 1 |
 | `momentum` | $0.46 | -99.5% | 35 | 20 | 36.7% / -30.6% | -17.2% (-26.8 to -6.6) | 0.31 | 99.5% | 0 |
 | `volume_spike` | $0.39 | -99.6% | 54 | 28 | 20.8% / -21.3% | -9.6% (-15.9 to -3.2) | 0.14 | 99.6% | 0 |
 | `random_control` | $0.38 | -99.6% | 106 | 28 | 22.7% / -18.4% | -6.8% (-11.4 to -1.9) | 0.58 | 99.7% | 0 |
@@ -24,7 +24,7 @@ Running **47.4 days** · 9,479 market checks · last check 2026-12-15T04:48:41Z 
 | Bot | 100+ trades | 30+ days | Profitable | Profitable at 2x costs | Edge CI above 0 | Beats coin flip | Beats holding SOL | Drawdown < 40% | Verdict |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
 | `claude_analyst` | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | collecting data |
-| `dip_reclaim` | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | collecting data |
+| `dip_reclaim` | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | collecting data |
 | `momentum` | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | collecting data |
 | `volume_spike` | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | collecting data |
 | `fresh_launch` | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | collecting data |
@@ -35,7 +35,7 @@ _Coin-flip test = permutation test of per-trade returns vs. `random_control` (sa
 
 | Bot | take_profit | stop_loss | trailing_stop | time_exit | liquidity_pulled | vanished |
 |---|---:|---:|---:|---:|---:|---:|
-| `dip_reclaim` | 24 | 20 | 17 | 3 | 0 | 0 |
+| `dip_reclaim` | 24 | 20 | 17 | 4 | 0 | 0 |
 | `fresh_launch` | 6 | 14 | 6 | 1 | 6 | 0 |
 | `momentum` | 5 | 26 | 3 | 1 | 0 | 0 |
 | `random_control` | 15 | 33 | 8 | 49 | 1 | 0 |
