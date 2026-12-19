@@ -1,17 +1,17 @@
 # Quant Lab report
 
-_Updated 2026-12-19 16:19 UTC · paper money only._
+_Updated 2026-12-19 16:24 UTC · paper money only._
 
 ## Meme coins (Solana) — live paper trading
 
-Running **51.9 days** · 10,162 market checks · last check 2026-12-19T16:19:07Z · each bot started with $100.00
+Running **51.9 days** · 10,163 market checks · last check 2026-12-19T16:24:07Z · each bot started with $100.00
 
 > **Season 2.** All bots were reset with fresh paper money; gates and stats count this season only. Earlier seasons:
 > - Season 1: 2026-10-11 to 2026-10-28, $10 per bot; ended with `fresh_launch`, `momentum`, `random_control`, `volume_spike` out of money. Archived in `data/crypto/archive/season-1/`.
 
 | Bot | Equity | Return | Trades | Win % | Avg win / loss | Per-trade avg (95% CI) | Profit factor | Max DD | Open |
 |---|---:|---:|---:|---:|---|---|---:|---:|---:|
-| `dip_reclaim` | $105.48 | +5.5% | 67 | 45 | 17.9% / -13.2% | 0.7% (-3.7 to 5.7) | 1.10 | 31.8% | 0 |
+| `dip_reclaim` | $110.07 | +10.1% | 67 | 45 | 17.9% / -13.2% | 0.7% (-3.7 to 5.7) | 1.10 | 31.8% | 1 |
 | `claude_analyst` _(off: no API key)_ | $100.00 | +0.0% | 0 | – | – | – | – | 0.0% | 0 |
 | `hold_sol` | $58.63 | -41.4% | 0 | – | – | – | – | 48.3% | 1 |
 | `momentum` | $0.46 | -99.5% | 35 | 20 | 36.7% / -30.6% | -17.2% (-26.8 to -6.6) | 0.31 | 99.5% | 0 |
